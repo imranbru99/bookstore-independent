@@ -242,5 +242,7 @@ Staff: counter and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
